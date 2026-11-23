@@ -4550,5 +4550,398 @@ export const blogPosts: BlogPostData[] = [
         date: 'November 15, 2026',
         author: 'Travel & Tourism Desk',
         keywords: 'places to visit in kelva beach palghar, kelva beach sightseeing, kelva fort palghar, sheetla devi temple kelva, tourist places near kelva beach, kelva dam palghar, kelva beach travel guide, things to do in kelva beach'
+    },
+    {
+        id: 50,
+        title: 'Pre-Wedding Photoshoot in Kelva Beach: Best Photography Spots & Resort Stay Guide (2026)',
+        slug: 'pre-wedding-photoshoot-in-kelva-beach-resort-guide',
+        summary: 'Planning a dream pre-wedding shoot near Mumbai or Thane? Discover why Kelva Beach is the ultimate photography destination with Casuarina pine groves, Portuguese sea fort, 50,000 sq ft lawns, and pool facilities at Raj Resort.',
+        content: `
+      <p>A pre-wedding photoshoot is more than just taking pictures; it is a visual celebration of your love story before your big day. Couples today are tired of clichéd studio backdrops and crowded urban parks in Mumbai or Thane where privacy is impossible and shooting permits cost a fortune. Instead, they seek cinematic, sun-kissed coastal locations that combine dramatic natural scenery with the luxury, privacy, and convenience of a dedicated resort basecamp.</p>
+
+      <p>Located just 90 minutes from Mumbai and easily accessible via the Western Express Highway (NH48), <strong>Kelva Beach in Palghar</strong> has rapidly emerged as one of Maharashtra\'s most sought-after pre-wedding photography destinations. With its expansive 8-kilometer shoreline, whispering <em>Suru</em> (Casuarina) pine forests, ancient sea fort, and the sprawling hospitality of <a href="/amenities"><strong>Raj Resort</strong></a>, you get a diverse variety of breathtaking frames all within minutes of each other.</p>
+
+      <h2>Top 5 Cinematic Photo Spots in and Around Kelva Beach</h2>
+
+      <h3>1. The Suru (Casuarina) Pine Grove: Misty Golden Hour Frames</h3>
+      <p>The dense pine forest running parallel to Kelva Beach is a photographer\'s dream. During early mornings and late afternoons, golden sunbeams filter through the towering evergreen needles, creating natural volumetric light (crepuscular rays). Whether you are dressed in flowing gowns, traditional sarees, or casual coastal linen, this backdrop produces ethereal, fairy-tale aesthetics without any harsh midday shadows.</p>
+
+      <h3>2. Kelva Sea Fort (Pankot): Dramatic Coastal Romance</h3>
+      <p>For majestic, royal-themed couple portraits, the 16th-century <strong>Kelva Sea Fort</strong> provides a dramatic Portuguese stone citadel backdrop. During low tide, couples can walk across the sandy ocean floor to shoot beside its ancient ramparts, carved archways, and sea-facing bastions with crashing ocean waves in the background.</p>
+
+      <h3>3. 50,000 Sq. Ft. Landscaped Lawns at Raj Resort</h3>
+      <p>After shooting on the beach, head over to <strong>Raj Resort</strong> just 2 minutes away. Our 50,000 square feet of manicured emerald green lawns, decorative palms, and shaded gazebos offer the perfect setting for romantic garden portraits, fairy-light evening captures, and colorful casual themes. Browse through our <a href="/gallery">Resort Gallery</a> to see real guest and event photography across our grounds.</p>
+
+      <h3>4. Sparkling Swimming Pool & Rain Dance Arena</h3>
+      <p>Looking for fun, candid, and high-energy water shots? The sparkling, chlorinated swimming pool at Raj Resort is framed by stone decks and tropical greenery. You can also utilize our <strong>rain dance arena</strong> for dramatic "dancing in the rain" romantic couple portraits with overhead misting showers and soft backlighting.</p>
+
+      <h3>5. Kelva Beach Sunset & Camel Buggy Rides</h3>
+      <p>As the sun dips into the Arabian Sea, the wide, gentle slope of Kelva Beach creates mirror-like wet sand reflections. Frame silhouette shots against burning orange and magenta skies, or capture timeless candid moments during a sunset horse buggy or camel ride along the water\'s edge.</p>
+
+      <h2>Why Raj Resort is the Essential Basecamp for Shoot Crews</h2>
+      <p>Experienced wedding photographers know that a successful pre-wedding shoot requires logistical comfort:
+      <ul>
+        <li><strong>AC Rooms for Wardrobe & Makeup Changes:</strong> Multiple outfit changes and intricate bridal makeup require clean, air-conditioned spaces with large mirrors, power outlets, and attached modern washrooms. Explore our accommodation options on our <a href="/rooms">Rooms Page</a>.</li>
+        <li><strong>Equipment Security & Fast Charging:</strong> Safe, secure rooms to store expensive camera lenses, drones, lighting rigs, and battery charging setups between shoot sessions.</li>
+        <li><strong>Delicious Fresh Meals on Schedule:</strong> Keep the couple and photography crew energized with piping-hot breakfast, authentic Agri-Koli fresh seafood lunches, or pure veg and Jain delicacies prepared fresh by our in-house chefs.</li>
+        <li><strong>Easy Travel & Hassle-Free Parking:</strong> Easy driving access via NH48 or local trains via Kelwa Road station. Detailed driving routes and train connections are available on our <a href="/location">Location Page</a>. We also offer ample free gated parking with 24/7 CCTV surveillance for production cars and vanity vans.</li>
+      </ul>
+      </p>
+
+      <h2>Recommended 1-Day Pre-Wedding Shoot Itinerary</h2>
+      <p>To maximize natural lighting and ensure zero fatigue for the bride and groom, professional wedding cinematographers recommend this schedule:
+      <ul>
+        <li><strong>06:00 AM – 08:30 AM:</strong> Sunrise shoot in the Casuarina pine grove and empty beach shores. Soft morning sunlight creates magical pastel hues.</li>
+        <li><strong>09:00 AM – 10:30 AM:</strong> Return to Raj Resort for a fresh, energizing breakfast and wardrobe/makeup change in your AC room.</li>
+        <li><strong>10:30 AM – 01:00 PM:</strong> Shaded lawn portraits, floral gazebo captures, and playful couple moments by the crystal-clear swimming pool.</li>
+        <li><strong>01:00 PM – 03:30 PM:</strong> Hearty coastal lunch feast and rest during peak harsh overhead sunlight. Review shots on laptop monitors with AC comfort.</li>
+        <li><strong>03:30 PM – 04:30 PM:</strong> Hair and styling touch-ups for the evening gown or royal ethnic attire.</li>
+        <li><strong>04:45 PM – 06:45 PM:</strong> Low-tide shoot at Kelva Sea Fort ramparts followed by dramatic sunset silhouettes on the wet sands of Kelva Beach.</li>
+        <li><strong>07:00 PM – 08:00 PM:</strong> Night fairy-light photos on Raj Resort lawns with warm ambient garden illumination before wrapping up.</li>
+      </ul>
+      </p>
+
+      <h2>Pre-Wedding Shoot & Stay Package Comparison (Raj Resort)</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Package Option</th>
+              <th>Duration</th>
+              <th>Ideal For</th>
+              <th>Key Inclusions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Daytime Shoot Day Pass</strong></td>
+              <td>09:00 AM – 06:30 PM</td>
+              <td>Quick 1-day photography shoots</td>
+              <td>AC room for changing, breakfast, lunch, high tea, lawn & pool access</td>
+            </tr>
+            <tr>
+              <td><strong>Overnight Golden Hour Package</strong></td>
+              <td>Check-in 12 PM / Check-out 10 AM</td>
+              <td>Sunrise + Sunset 2-day cinematic shoots</td>
+              <td>Overnight AC Deluxe stay, dinner, breakfast, early sunrise beach access</td>
+            </tr>
+            <tr>
+              <td><strong>Full Production Crew Suite</strong></td>
+              <td>Overnight Stay</td>
+              <td>Large photo & video crew (6–10 pax)</td>
+              <td>AC Big Family Room (multiple beds), all meals, dedicated changing area</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blog-callout">
+        <p><strong>📸 Photography Pro-Tip:</strong> Schedule your beach shoot for two distinct windows: <strong>06:30 AM to 09:00 AM</strong> for soft sunrise lighting and peaceful, empty sands; and <strong>04:30 PM to 06:45 PM</strong> for dramatic sunset reflections. Spend the sunny midday hours shooting in Raj Resort\'s shaded gardens, taking pool breaks, and enjoying a relaxing lunch!</p>
+      </div>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>Is permission or a permit required to shoot on Kelva Beach?</h4>
+        <p>Public photography on the beach and in the pine forest for personal pre-wedding shoots does not require expensive municipal permits. For shooting on resort lawns and by the pool, advance coordination with Raj Resort management ensures uninterrupted privacy.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can the resort provide an AC room specifically for makeup and dress changes?</h4>
+        <p>Yes! Raj Resort offers day-use and overnight AC Deluxe rooms with large dressing mirrors, modern attached bathrooms, and reliable power backup specifically tailored for makeup artists and wardrobe changes.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Are drone cameras permitted for aerial photography in Kelva?</h4>
+        <p>Yes, drone videography is commonly conducted over the Kelva shoreline, pine woods, and open lawns of Raj Resort, complying with standard civil drone guidelines.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How far is Kelva Beach from Mumbai for a photography trip?</h4>
+        <p>Kelva Beach is just 95 km from Borivali via the Western Express Highway (NH48). The drive takes roughly 1.5 to 2 hours, making it an easy day-trip or weekend shoot destination.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How can I book Raj Resort for a pre-wedding shoot or couple stay?</h4>
+        <p>You can reserve directly by calling our desk at <a href="tel:+919890165286">+91 9890165286</a> or inquiring through our <a href="/contact">Contact Page</a> for customized photography packages and room discounts.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Book Your Dream Pre-Wedding Shoot at Raj Resort!</h3>
+        <p>Capture cinematic coastal love stories with lush lawns, sparkling pool waters, and breathtaking beach sunsets.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Book Photography Package: +91 9890165286</a>
+      </div>
+`,
+        image: '/images/wedding.webp',
+        date: 'November 18, 2026',
+        author: 'Events & Media Team',
+        keywords: 'pre wedding shoot in kelva beach, pre wedding photoshoot locations in palghar, beach photography resort near mumbai, kelva beach photoshoot spots, couple photoshoot resort in kelva, pre wedding shoot near thane with beach and lawn'
+    },
+    {
+        id: 51,
+        title: 'Weekend Road Trip from Surat & Vapi to Kelva Beach: Complete Gujarat to Palghar Beach Resort Guide (2026)',
+        slug: 'surat-vapi-to-kelva-beach-weekend-road-trip-guide',
+        summary: 'Planning a road trip from Surat, Valsad, or Vapi? Discover why Kelva Beach in Palghar is South Gujarat\'s favorite beach destination with pure veg/Jain food, swimming pool, rain dance, and luxury stays at Raj Resort.',
+        content: `
+      <p>For residents of South Gujarat—especially bustling industrial and commercial hubs like <strong>Surat, Navsari, Valsad, and Vapi</strong>—the search for a peaceful coastal weekend getaway often leads to disappointment. Local beaches like Dumas and Suvali are heavily crowded, while popular coastal spots like Daman and Silvassa can feel congested during peak holidays. Driving all the way south to Goa requires at least 15 hours of grueling driving or expensive flights.</p>
+
+      <p>Fortunately, just across the Maharashtra border along the seamless, 6-lane Mumbai-Ahmedabad National Highway (NH48), lies North Konkan\'s tranquil coastal secret: <strong>Kelva Beach in Palghar</strong>. Located only <strong>1.5 hours from Vapi</strong> and roughly <strong>3.5 hours from Surat</strong>, Kelva Beach offers an 8-kilometer stretch of pristine sand, lush Casuarina pine groves, and the warm hospitality of <a href="/rooms"><strong>Raj Resort</strong></a>.</p>
+
+      <h2>Distance & Driving Times from South Gujarat to Kelva Beach</h2>
+      <p>The road trip down NH48 is smooth, scenic, and well-equipped with modern highway food plazas:
+      <ul>
+        <li><strong>From Vapi:</strong> ~110 km | Driving Time: <strong>1 hr 45 mins</strong></li>
+        <li><strong>From Valsad:</strong> ~135 km | Driving Time: <strong>2 hrs 15 mins</strong></li>
+        <li><strong>From Navsari:</strong> ~175 km | Driving Time: <strong>2 hrs 45 mins</strong></li>
+        <li><strong>From Surat:</strong> ~215 km | Driving Time: <strong>3 hrs 30 mins</strong></li>
+      </ul>
+      Simply cruise down NH48 past the Bhilad and Talasari border, take the smooth Manor-Palghar exit, and follow scenic, tree-lined state highways straight to Raj Resort in Jasodi, Kelva Beach. View our comprehensive directions on the <a href="/location">Location & Directions Map</a>.</p>
+
+      <h2>Why Gujarati Families & Groups Love Raj Resort Kelva</h2>
+
+      <h3>1. 100% Pure Vegetarian & Jain Culinary Excellence</h3>
+      <p>We understand that food is the cornerstone of every Gujarati family vacation. At Raj Resort, vegetarian dining is not an afterthought:
+      <ul>
+        <li><strong>Strict Separate Vegetarian Kitchen:</strong> We operate dedicated cookware and separate kitchen preparation areas for all vegetarian and Jain dishes.</li>
+        <li><strong>Authentic Jain Preparations:</strong> Savor delicious gravies, seasonal vegetable curries, Dal Tadka, and hot phulkas cooked strictly without onion, garlic, or root vegetables upon request.</li>
+        <li><strong>Rich Maharashtrian & North Indian Specialties:</strong> Enjoy creamy Paneer Butter Masala, traditional Pithla-Bhakri, aromatic Jeera rice, roasted papad, and delectable desserts like hot Gulab Jamuns and Shrikhand.</li>
+      </ul>
+      </p>
+
+      <h3>2. Sparkling Swimming Pool & DJ Rain Dance Fun</h3>
+      <p>Beat the coastal heat with a plunge into our large, hygienically chlorinated swimming pool. Featuring a safe 3-foot shallow end for children and deeper sections for adults, the pool is paired with an energetic <strong>rain dance arena</strong> where party beats and cooling overhead mist showers keep your entire family smiling. Discover all our on-site facilities on our <a href="/amenities">Amenities Page</a>.</p>
+
+      <h3>3. Spacious Family Rooms (Stay Together in One Suite)</h3>
+      <p>Traveling with extended family, aunts, uncles, and cousins? Our flagship <strong>AC Big Family Room</strong> comfortably accommodates 8 to 10 guests with multiple beds, living space, and attached modern baths for just <strong>₹10,000 per day (₹1,250 per head)</strong>, including complimentary next-morning breakfast! We also offer cozy AC Economic and Deluxe rooms for couples. Explore photos on our <a href="/gallery">Gallery Page</a>.</p>
+
+      <h3>4. 2-Minute Walk to the Shoreline</h3>
+      <p>Forget about parking chaos or long commutes. Raj Resort is located just a 2-minute flat stroll through pine trees onto Kelva Beach. Enjoy morning sea breezes, watch your children build sandcastles, or take an evening camel or horse-drawn buggy ride as the sun sets over the Arabian Sea.</p>
+
+      <h2>Sample 2-Day Road Trip Itinerary from Gujarat</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>Milestone</th>
+              <th>Travel Experience & Highlights</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>07:00 AM</strong></td>
+              <td>Depart from Surat / Vapi</td>
+              <td>Smooth morning cruise down NH48; highway breakfast stop</td>
+            </tr>
+            <tr>
+              <td><strong>10:30 AM</strong></td>
+              <td>Arrive at Raj Resort Kelva</td>
+              <td>Warm welcome, drop bags, and enjoy refreshing welcome drinks</td>
+            </tr>
+            <tr>
+              <td><strong>11:15 AM</strong></td>
+              <td>Pool & Rain Dance Session</td>
+              <td>Dive into the chlorinated swimming pool and enjoy family rain dance music</td>
+            </tr>
+            <tr>
+              <td><strong>01:30 PM</strong></td>
+              <td>Lavish Pure Veg / Jain Buffet</td>
+              <td>Wholesome hot lunch featuring paneer, dal, seasonal curries, and rotis</td>
+            </tr>
+            <tr>
+              <td><strong>04:30 PM</strong></td>
+              <td>Kelva Beach & Sea Fort Visit</td>
+              <td>Barefoot walk on the sands; explore historic Kelva Sea Fort during low tide</td>
+            </tr>
+            <tr>
+              <td><strong>08:30 PM</strong></td>
+              <td>Lawn Dinner Under the Stars</td>
+              <td>Dinner on 50,000 sq ft illuminated lawns under cool coastal breezes</td>
+            </tr>
+            <tr>
+              <td><strong>Next Day 09:00 AM</strong></td>
+              <td>Complimentary Breakfast & Swim</td>
+              <td>Morning breakfast, final pool dip, checkout at 10 AM, and visit Kelva Dam</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blog-callout">
+        <p><strong>🚗 Border Transit Advantage:</strong> Driving between South Gujarat and Palghar on NH48 is fast and hassle-free with modern FASTag toll lanes. No special state permits or vehicle passes are required for passenger cars traveling from Gujarat into Maharashtra!</p>
+      </div>
+
+      <h2>Sightseeing Stops on Your Return Drive to Gujarat</h2>
+      <p>Before heading back to Vapi or Surat on Sunday afternoon, explore these nearby Palghar attractions:
+      <ul>
+        <li><strong>Kelva Dam & Sheetla Devi Temple:</strong> Located just 10 minutes from the resort, the ancient Sheetla Devi Temple is surrounded by serene temple ponds and lush coconut orchards. Kelva Dam offers peaceful freshwater views and dense forest paths.</li>
+        <li><strong>Shirgaon Fort:</strong> A well-preserved coastal fort situated near Shirgaon Beach, featuring imposing stone bastions and panoramic vistas of the Arabian Sea.</li>
+        <li><strong>Palghar Local Market:</strong> Pick up fresh local Alphonso mango products, dried fish (for non-veg lovers), and fresh regional chickoos (sapota) grown locally in Palghar-Dahanu belt.</li>
+      </ul>
+      </p>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>How far is Kelva Beach from Surat and Vapi by road?</h4>
+        <p>Kelva Beach is roughly 110 km (1 hour 45 minutes) from Vapi and approximately 215 km (3.5 hours) from Surat via the smooth 6-lane NH48 highway.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can Raj Resort accommodate strict Jain dietary requirements?</h4>
+        <p>Yes! We have extensive experience catering to Jain families from Gujarat, providing delicious meals prepared strictly without onion, garlic, potatoes, or root vegetables in dedicated cookware.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Is secure parking available for Gujarat-registered private cars and SUVs?</h4>
+        <p>Yes, Raj Resort provides a large, gated private parking compound with 24-hour security guards and CCTV surveillance, completely free for all guests.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can we book a 1-day picnic trip from Vapi or Valsad without staying overnight?</h4>
+        <p>Yes! Many guests from Vapi and Valsad visit for a 1-day picnic package starting at ₹650 per person, which includes breakfast, lunch buffet, high tea, swimming pool, and rain dance access from 09:00 AM to 06:00 PM.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How do I make a direct booking from Gujarat?</h4>
+        <p>You can contact our reservations desk directly by calling <a href="tel:+919890165286">+91 9890165286</a> or sending an inquiry through our <a href="/contact">Contact Page</a> for instant booking confirmation.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Plan Your Gujarat-to-Kelva Beach Road Trip Today!</h3>
+        <p>Escape to sparkling pool waters, authentic pure veg dining, and uncrowded shores at Raj Resort Kelva.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Book Your Getaway: +91 9890165286</a>
+      </div>
+`,
+        image: '/images/build.webp',
+        date: 'November 20, 2026',
+        author: 'Travel & Tourism Desk',
+        keywords: 'surat to kelva beach weekend trip, weekend getaways from surat to beach resort, vapi to kelva beach resort, valsad to kelva beach road trip, resorts near gujarat border with swimming pool, pure veg beach resort near vapi and surat, palghar beach resort from gujarat'
+    },
+    {
+        id: 52,
+        title: 'Best College Picnic & Student Group Outing Resort in Palghar Near Mumbai (Under ₹800–₹1,000 with Pool & DJ Rain Dance)',
+        slug: 'college-picnic-student-group-outing-resort-palghar-kelva',
+        summary: 'Planning a budget college picnic or student group outing near Mumbai or Thane? Discover Raj Resort Kelva: large swimming pool, DJ rain dance, unlimited buffet food, 50,000 sq ft lawns, and direct local train access under ₹800–₹1,000.',
+        content: `
+      <p>College life is defined by spontaneous adventures, tight-knit friend groups, and the urgent need to break free from semester exams, project submissions, and daily campus routines. But when organizing a class picnic, department offsite, or college reunion from Mumbai, Thane, or Navi Mumbai, student committees always run into the same brick wall: <strong>budget constraints</strong>. Expensive commercial water parks charge upwards of ₹1,500 per entry ticket before even considering food, while high-end villas demand steep deposits that students simply cannot afford.</p>
+
+      <p>Enter <strong>Raj Resort at Kelva Beach, Palghar</strong> — Maharashtra\'s favorite budget-friendly youth outing destination. Offering all-inclusive day picnic and group stay packages starting from <strong>under ₹800 to ₹1,000 per person</strong>, Raj Resort combines a crystal-clear swimming pool, an electric DJ rain dance arena, unlimited home-style buffet dining, 50,000 square feet of sports lawns, and direct local train connectivity from Mumbai!</p>
+
+      <h2>Why Students & College Groups Choose Raj Resort Kelva</h2>
+
+      <h3>1. Massive Chlorinated Swimming Pool & DJ Rain Dance Arena</h3>
+      <p>The centerpiece of any college picnic is the water party! Our full-sized, chlorinated swimming pool gives students plenty of space for water volleyball, splash battles, and leisurely swims. Right beside the pool is our high-energy <strong>rain dance arena</strong>, equipped with overhead cooling shower jets and a powerful sound system playing Bollywood, EDM, and viral party tracks. It is the ultimate spot to dance your exam stress away! Explore all recreational amenities on our <a href="/amenities">Amenities & Pool Guide</a>.</p>
+
+      <h3>2. Direct Local Train Connectivity (Travel Under ₹30!)</h3>
+      <p>You don\'t need to rent expensive private tourist buses. Western Railway operates frequent direct <strong>Dahanu EMU suburban local trains</strong> from Churchgate, Dadar, Bandra, Andheri, and Borivali directly to <strong>Kelwa Road station</strong> in just 70 to 80 minutes. A student train ticket costs less than ₹30, and shared auto-rickshaws connect the station to Raj Resort\'s gates in under 12 minutes for just ₹20–₹30! Check our <a href="/location">Location Page</a> for detailed train timings and driving maps.</p>
+
+      <h3>3. Unlimited Coastal Buffet Meals (Non-Veg & Pure Veg)</h3>
+      <p>Swimming and dancing build up a massive appetite. Our youth group packages include generous, unlimited buffet dining:
+      <ul>
+        <li><strong>Morning Breakfast:</strong> Hot Maharashtrian Kanda Poha, spicy Kolhapuri Misal Pav with crispy farsan, and unlimited steaming ginger tea or coffee.</li>
+        <li><strong>Grand Buffet Lunch:</strong> Choice of authentic fresh coastal fish curry/fry (Surmai/Pomfret), spicy Chicken Handi, or rich Pure Vegetarian Paneer Butter Masala, seasonal vegetables, Dal Tadka, hot chapatis, steamed rice, and refreshing pink <em>Solkadhi</em>.</li>
+        <li><strong>Evening High Tea:</strong> Crispy hot onion and potato bhajiyas (pakoras) served with evening tea before heading to the beach.</li>
+      </ul>
+      </p>
+
+      <h3>4. 50,000 Sq. Ft. Lawns for Cricket, Football & Group Games</h3>
+      <p>Our expansive, gated green lawns provide unlimited open-air space for college activities. Organize inter-department box cricket tournaments, tug-of-war, football matches, musical chairs, or outdoor acoustic jam sessions on lush grass surrounded by coconut palms. You can view pictures of student picnics on our <a href="/gallery">Photo Gallery</a>.</p>
+
+      <h3>5. 2-Minute Stroll to Kelva Beach Water Sports</h3>
+      <p>Just 200 meters from our resort gates lies the expansive 8-km Kelva Beach shoreline. Students can enjoy camel rides, horse buggies, and adrenaline-pumping water sports like banana boat rides, jet skiing, and bumper rides at very reasonable student rates.</p>
+
+      <h2>Sample 1-Day College Picnic Schedule at Raj Resort</h2>
+      <p>Here is how college committees organize a seamless, action-packed 1-day outing:
+      <ul>
+        <li><strong>07:30 AM – 09:00 AM:</strong> Catch the direct Dahanu suburban local train from Dadar or Borivali to Kelwa Road station. Shared autos take 10 minutes to reach Raj Resort.</li>
+        <li><strong>09:15 AM – 10:15 AM:</strong> Check into group changing rooms, drop bags, and recharge with unlimited breakfast (Poha, Misal Pav, Tea/Coffee).</li>
+        <li><strong>10:30 AM – 01:00 PM:</strong> Dive into the swimming pool for water volleyball and turn on the beats in the rain dance arena!</li>
+        <li><strong>01:15 PM – 02:45 PM:</strong> Unlimited buffet feast featuring fresh Konkani fish curry or pure veg paneer curries with piping-hot chapatis.</li>
+        <li><strong>02:45 PM – 04:15 PM:</strong> Turf cricket, football, frisbee, and group games on our 50,000 sq ft lawns.</li>
+        <li><strong>04:15 PM – 04:45 PM:</strong> Evening tea break with hot crunchy pakoras (bhajiyas).</li>
+        <li><strong>04:45 PM – 06:30 PM:</strong> Stroll over to Kelva Beach for sunset photography, beach volleyball, and watersports.</li>
+        <li><strong>06:45 PM:</strong> Head back to Kelwa Road station to catch the return local train back to Mumbai or Thane.</li>
+      </ul>
+      </p>
+
+      <h2>Student Group & College Picnic Packages (2026 Tariffs)</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Package Type</th>
+              <th>Timings</th>
+              <th>Tariff (Per Student)</th>
+              <th>Included Facilities & Meals</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>College 1-Day Picnic (Veg)</strong></td>
+              <td>09:00 AM – 06:00 PM</td>
+              <td><strong>₹650 – ₹800</strong></td>
+              <td>Breakfast, unlimited veg lunch buffet, high tea & bhajiyas, pool, rain dance & lawns</td>
+            </tr>
+            <tr>
+              <td><strong>College 1-Day Picnic (Non-Veg)</strong></td>
+              <td>09:00 AM – 06:00 PM</td>
+              <td><strong>₹850 – ₹1,000</strong></td>
+              <td>Breakfast, unlimited coastal fish/chicken lunch, high tea, pool, rain dance & lawns</td>
+            </tr>
+            <tr>
+              <td><strong>Overnight Group Stay (AC Big Family Room)</strong></td>
+              <td>Check-in 12 PM / Check-out 10 AM</td>
+              <td><strong>₹1,250 per head</strong> (Base 8 Pax)</td>
+              <td>AC room stay, complimentary breakfast, swimming pool, rain dance, free parking. See room details on our <a href="/rooms">Rooms Page</a>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blog-callout">
+        <p><strong>🎓 College Committee Special:</strong> Organizing a group of 25 or more students? Call our group reservations desk at <a href="tel:+919890165286"><strong>+91 9890165286</strong></a> or contact us via our <a href="/contact">Contact Page</a> for special student discount rates, dedicated dining spaces, and sound system coordination!</p>
+      </div>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>What is the minimum group size for student discounts at Raj Resort?</h4>
+        <p>Special college and student group discounts apply for groups of 15 or more students, with customized budget packages tailored to college committee budgets.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Are changing rooms and locker facilities available for 1-day picnics?</h4>
+        <p>Yes! We provide clean, separate male and female changing rooms and washrooms with continuous fresh water so students can comfortably change after swimming and rain dance sessions.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can college groups bring their own music or DJ playlists?</h4>
+        <p>Yes, college groups can connect their own music playlists to our rain dance and lawn sound setups within resort hours and volume regulations.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How safe is Raj Resort for student picnics and female students?</h4>
+        <p>Raj Resort is a fully gated, secure private property with 24-hour security guards, CCTV surveillance, and polite hospitality staff, ensuring a safe and comfortable environment for all students.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can students reach Raj Resort by public local train from Mumbai?</h4>
+        <p>Yes. Students can take any direct Dahanu EMU local train from Churchgate, Dadar, Andheri, or Borivali to Kelwa Road station (~75 mins), followed by a quick 10-minute auto-rickshaw to Raj Resort.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Plan the Ultimate College Picnic at Raj Resort!</h3>
+        <p>Enjoy swimming, DJ rain dance beats, and unlimited coastal feasts on a student-friendly budget at Kelva Beach.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Call for Student Deals: +91 9890165286</a>
+      </div>
+`,
+        image: '/images/pool3.webp',
+        date: 'November 22, 2026',
+        author: 'Youth & Events Team',
+        keywords: 'college picnic resort near mumbai, student group outing resort in palghar, low budget pool party resort for friends near thane, kelva beach group picnic packages for students, 1 day picnic resort for college students, budget group stay kelva beach with pool'
     }
 ];
