@@ -4944,4 +4944,390 @@ export const blogPosts: BlogPostData[] = [
         author: 'Youth & Events Team',
         keywords: 'college picnic resort near mumbai, student group outing resort in palghar, low budget pool party resort for friends near thane, kelva beach group picnic packages for students, 1 day picnic resort for college students, budget group stay kelva beach with pool'
     }
+    ,{
+        id: 53,
+        title: 'Intimate Beach Wedding, Haldi & Engagement Resort in Palghar: 50,000 Sq. Ft. Lawn Guide (2026)',
+        slug: 'intimate-beach-wedding-haldi-mehendi-engagement-resort-palghar-kelva',
+        summary: 'Planning a poolside Haldi, outdoor Mehendi, ring ceremony, or intimate destination wedding near Mumbai? Discover Raj Resort Kelva with 50,000 sq. ft. lawns, AC family rooms, pure veg/Jain feasts, and beach proximity.',
+        content: `
+      <p>Across Maharashtra and Gujarat, couples and families are moving away from cramped, noisy city banquet halls with restrictive decor rules and exorbitant catering markups. Instead, modern celebrations favor open-air coastal charm: sunny morning <strong>Haldi ceremonies beside a swimming pool</strong>, breezy evening <strong>Mehendi functions under coconut palms</strong>, and starlit <strong>engagement or wedding receptions</strong> surrounded by manicured greenery just steps from the sea.</p>
+
+      <p>Located roughly 100 km from Mumbai along NH48, <strong>Raj Resort at Kelva Beach, Palghar</strong> offers the rare combination of a massive <strong>50,000 sq. ft. landscaped garden lawn</strong>, poolside celebration spaces, comfortable on-site AC accommodation, and customizable coastal & pure vegetarian feasts—all at transparent, family-friendly pricing.</p>
+
+      <h2>Why Host Your Wedding, Haldi, or Ring Ceremony at Raj Resort?</h2>
+
+      <h3>1. Sprawling 50,000 Sq. Ft. Landscaped Outdoor Lawns</h3>
+      <p>Space defines the energy of an Indian celebration. Our gated, vehicle-free <strong>50,000 sq. ft. lawn</strong> gives decorators and families complete freedom to set up grand floral mandaps, fairy-light canopies, live dhol-tasha entryways, and spacious dining counters without feeling crowded. Browse real celebration backdrops in our <a href="/gallery">Resort Gallery</a> and explore our venue overview on the <a href="/amenities">Amenities Page</a>.</p>
+
+      <div class="my-6 text-center">
+        <img src="/images/wedding1.webp" alt="Outdoor wedding and celebration lawn setup with floral decor at Raj Resort Kelva Beach Palghar" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Spacious open-air lawn space at Raj Resort tailored for mandaps, sangeet stages, and receptions</p>
+      </div>
+
+      <h3>2. Poolside Haldi & Rain Dance Sangeet Energy</h3>
+      <p>Morning Haldi rituals come alive next to our crystal-clear swimming pool. Guests can enjoy organic turmeric blessings, flower showers, and lively music on the poolside deck—and younger cousins can immediately jump into the pool or hit our <strong>rain dance arena</strong> afterward! Having water recreation built right into the venue eliminates the need to hire external entertainment setups.</p>
+
+      <h3>3. All Guests Stay Together in On-Site AC Rooms</h3>
+      <p>Coordinating scattered guest hotels ruins wedding momentum. At Raj Resort, close relatives, bridal makeup artists, and outstation guests stay comfortably inside one gated coastal compound:
+      <ul>
+        <li><strong>AC Big Family Room (₹10,000/day for min. 8 guests):</strong> Over 400 sq. ft. with multiple beds and a dedicated seating area—ideal for bridesmaids, groomsmen, or extended aunties and uncles getting ready together.</li>
+        <li><strong>AC Deluxe Rooms (₹4,200/day for 2 guests):</strong> 250 sq. ft. upgraded rooms featuring premium bedding, mini fridge, and cable TV—great for the couple, parents, and elders.</li>
+        <li><strong>AC Standard (₹3,500/day) & Economic Rooms (₹3,000/day):</strong> Clean, air-conditioned options for friends and extended guests.</li>
+      </ul>
+      Every overnight stay includes complimentary next-morning breakfast (Check-in 12:00 PM / Check-out 10:00 AM). View complete room specs and direct tariffs on our <a href="/rooms">Rooms & Tariffs Page</a>.</p>
+
+      <div class="my-6 text-center">
+        <img src="/images/lawnn.webp" alt="50000 sq ft lush green landscaped garden lawn at Raj Resort Palghar for mehendi and engagement events" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Manicured 50,000 sq. ft. lawns surrounded by coastal palms for daytime Mehendi and evening receptions</p>
+      </div>
+
+      <h3>4. Pure Veg, Jain & Authentic Coastal Catering Flexibility</h3>
+      <p>Food is what every wedding guest remembers most. Raj Resort's in-house kitchen offers both <strong>dedicated pure vegetarian/Jain cooking</strong> (using separate utensils and zero onion/garlic upon request) as well as authentic Maharashtrian and Konkani spreads. From hot Kanda Poha and Misal Pav breakfasts for early morning rituals to lavish multi-cuisine buffets for evening receptions, meals are served fresh and piping hot.</p>
+
+      <h3>5. Steps from Kelva Beach for Sunset Couple Portraits</h3>
+      <p>Between ceremonies, the bride, groom, and photography team can walk just a few minutes onto the peaceful 8-km Kelva shoreline and surrounding Suru pine groves for effortless golden-hour portraits—without fighting city traffic or paying extra venue fees.</p>
+
+      <h2>Event & Ceremony Spaces at a Glance</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Wedding Function</th>
+              <th>Best Zone at Raj Resort</th>
+              <th>Timing Suggestion</th>
+              <th>Highlights & Setup Ideas</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Morning Haldi</strong></td>
+              <td>Swimming Pool Deck & Adjacent Lawn</td>
+              <td>09:00 AM – 12:30 PM</td>
+              <td>Yellow marigold drapes, urli bowls, poolside splash & rain dance fun</td>
+            </tr>
+            <tr>
+              <td><strong>Mehendi & High Tea</strong></td>
+              <td>Shaded Garden & Main Lawn</td>
+              <td>03:00 PM – 06:00 PM</td>
+              <td>Colorful bolster seating, acoustic folk music, hot pakoras & masala chai</td>
+            </tr>
+            <tr>
+              <td><strong>Ring Ceremony / Sangeet</strong></td>
+              <td>50,000 Sq. Ft. Illuminated Lawn</td>
+              <td>07:00 PM – 10:30 PM</td>
+              <td>Fairy-light stage backdrop, family dance floor & multi-cuisine dinner buffet</td>
+            </tr>
+            <tr>
+              <td><strong>Intimate Wedding Pheras</strong></td>
+              <td>Central Green Lawn Mandap</td>
+              <td>Morning or Twilight</td>
+              <td>Open-air mandap under coastal breeze with on-site AC rooms for Baraat & family</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blog-callout">
+        <p><strong>💍 Outstation Guest Transit Tip:</strong> Relatives arriving without cars can catch direct Western Railway trains to <strong>Kelwa Road Station (~5 km away)</strong> or <strong>Palghar Station (~15 km away)</strong>, while drivers enjoy effortless highway access via NH48 and free gated on-site parking. Check full directions on our <a href="/location">Location Page</a>.</p>
+      </div>
+
+      <h2>24/7 Power Backup, Security & Elder Comfort</h2>
+      <p>Outdoor events demand dependable infrastructure. Raj Resort provides <strong>24/7 power backup</strong> for lighting and sound, spacious complimentary parking for guest buses and private cars, ground-accessible lawn seating for senior citizens, and doctor-on-call assistance for total peace of mind.</p>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>How large is the wedding and event lawn at Raj Resort Kelva?</h4>
+        <p>Raj Resort features 50,000 sq. ft. of manicured green lawn and garden spaces, ideal for intimate destination weddings, engagement parties, Haldi ceremonies, and family receptions.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can we stay overnight at the venue for a two-day wedding celebration?</h4>
+        <p>Yes! Families can book combinations of AC Economic (₹3,000), AC Standard (₹3,500), AC Deluxe (₹4,200), and AC Big Family Rooms (₹10,000 for min. 8 guests) so the entire wedding party stays together on site.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Do you serve pure vegetarian and Jain wedding menus?</h4>
+        <p>Yes, we provide pure vegetarian and strict Jain menus prepared with separate cookware and kitchen arrangements tailored for Gujarati, Marwari, and Maharashtrian families.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Is parking available for wedding guests and buses coming from Mumbai or Palghar?</h4>
+        <p>Yes, we offer spacious, complimentary gated on-site parking capable of accommodating private cars, SUVs, and group tempo travelers or buses.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How do we check event dates and request a custom wedding package quote?</h4>
+        <p>Call our management desk directly at <a href="tel:+919890165286">+91 9890165286</a> or submit your event dates on our <a href="/contact">Contact Page</a> to schedule a property visit and custom quote.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Plan Your Dream Coastal Celebration at Raj Resort!</h3>
+        <p>Reserve our 50,000 sq. ft. lawns, poolside spaces, and AC family suites for your upcoming Haldi, engagement, or wedding.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Inquire for Event Dates: +91 9890165286</a>
+      </div>
+    `,
+        image: '/images/wedding1.webp',
+        date: 'November 26, 2026',
+        author: 'Events & Hospitality Team',
+        keywords: 'haldi mehendi venue in kelva beach, engagement party lawn resort palghar, intimate destination wedding resort near mumbai, marriage lawn in palghar near beach, wedding reception garden kelva, resort with rooms and lawn for wedding in palghar'
+    },
+    {
+        id: 54,
+        title: 'Pune & Navi Mumbai to Kelva Beach Road Trip: Why Palghar Beats Crowded Alibaug Weekends',
+        slug: 'pune-navi-mumbai-to-kelva-beach-road-trip-resort-guide',
+        summary: 'Planning a coastal road trip from Pune, Vashi, or Panvel? Discover why driving to Kelva Beach & Raj Resort in Palghar beats bumper-to-bumper Alibaug ferry queues, with route timings and AC room tariffs.',
+        content: `
+      <p>Every Friday evening, thousands of cars leave <strong>Pune, Pimpri-Chinchwad, Panvel, and Navi Mumbai</strong> chasing the same crowded coastal route toward Alibaug and Kashid. The result is all too predictable: long queues at Ro-Ro ferry terminals, slow single-lane coastal bottlenecks, sky-high weekend villa tariffs, and packed beaches where finding parking feels like a second job.</p>
+
+      <p>Savvy road-trippers have discovered a far calmer, faster, and better-value coastal escape to the north: <strong>Kelva Beach in Palghar</strong>. Connected smoothly via expressways and the wide Mumbai–Ahmedabad National Highway (NH48), Kelva delivers 8 kilometers of serene Casuarina-lined sands, zero ferry dependency, and warm resort comfort at <a href="/rooms"><strong>Raj Resort Kelva Beach</strong></a>.</p>
+
+      <h2>Driving Distance & Route Guide from Pune & Navi Mumbai</h2>
+      <p>Unlike South Konkan trips that wind through narrow ghats or depend on ferry tides, driving to Kelva is 100% road-connected:
+      <ul>
+        <li><strong>From Pune (approx. 240 km | 5–6 hours drive):</strong> Take the Mumbai–Pune Expressway toward Panvel/Kalamboli, connect via Navi Mumbai and Thane (Ghodbunder Road) onto the Western Express Highway (NH48), cruise past Virar and Vasai, take the Manor/Palghar exit, and follow green countryside roads straight to Mangelwada, Kelva Beach.</li>
+        <li><strong>From Navi Mumbai — Vashi, Kharghar & Panvel (approx. 115–130 km | 2.5–3 hours):</strong> Beat morning rush by starting at 06:30 AM via Thane–Ghodbunder or Mulund–Airoli link toward NH48 for a smooth coastal arrival before lunch.</li>
+      </ul>
+      Check exact pin coordinates and railway backup routes on our <a href="/location">Location & Travel Info Page</a>.</p>
+
+      <div class="my-6 text-center">
+        <img src="/images/build2.webp" alt="Palm-lined exterior buildings and tranquil courtyard at Raj Resort Kelva Beach Palghar" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Serene palm-fringed resort buildings and spacious gated grounds awaiting your weekend arrival</p>
+      </div>
+
+      <h2>Kelva Beach vs. Alibaug: Road Trip Comparison for Pune & Navi Mumbai Drivers</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Travel Factor</th>
+              <th>Kelva Beach (Raj Resort)</th>
+              <th>Alibaug / Mandwa Weekend</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Travel Mode</strong></td>
+              <td>100% highway road trip via NH48 (no ferry wait)</td>
+              <td>Requires expensive Ro-Ro ferry booking or slow Pen traffic</td>
+            </tr>
+            <tr>
+              <td><strong>Parking at Beach & Stay</strong></td>
+              <td>Complimentary gated on-site parking at Raj Resort + walk to beach</td>
+              <td>Congested street parking and paid beach lots</td>
+            </tr>
+            <tr>
+              <td><strong>Weekend Tariff Value</strong></td>
+              <td>AC Rooms from ₹3,000/day (includes morning breakfast)</td>
+              <td>Often ₹6,500–₹12,000+ for comparable pool resorts</td>
+            </tr>
+            <tr>
+              <td><strong>Beach Crowds</strong></td>
+              <td>Wide, peaceful 8-km shoreline with pine forest shade</td>
+              <td>Heavily crowded weekend shores and water-sport queues</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>What Awaits You at Raj Resort After the Drive</h2>
+      <p>Nothing cures highway fatigue faster than stepping straight out of your car into coastal breezes:
+      <ul>
+        <li><strong>Instant Poolside Refreshment:</strong> Dive into our sparkling, chlorinated swimming pool or let loose in the <strong>rain dance arena</strong> with energetic music right after checking in at 12:00 PM.</li>
+        <li><strong>Restful AC Rooms for Couples & Families:</strong> Choose from <strong>AC Economic (₹3,000)</strong>, <strong>AC Standard (₹3,500)</strong>, <strong>AC Deluxe with mini fridge (₹4,200)</strong>, or our spacious <strong>AC Big Family Room (₹10,000 for min. 8 guests)</strong>—all equipped with Wi-Fi, attached modern washrooms, and complimentary next-morning breakfast.</li>
+        <li><strong>50,000 Sq. Ft. Garden Lawns:</strong> Stretch your legs with evening walks, badminton, or cricket matches on expansive vehicle-free greenery. See facilities on our <a href="/amenities">Amenities Page</a> and photos on our <a href="/gallery">Gallery Page</a>.</li>
+        <li><strong>Fresh Coastal & Pure Veg Cuisine:</strong> Savor authentic Konkani seafood curries, spicy chicken dishes, or pure vegetarian/Jain thalis without driving out again.</li>
+      </ul>
+      </p>
+
+      <div class="my-6 text-center">
+        <img src="/images/rooms/ac-deluxe.webp" alt="Spacious air-conditioned Deluxe Room with comfortable bedding at Raj Resort Kelva" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Cool, comfortable AC Deluxe Rooms with complimentary morning breakfast ready after your highway drive</p>
+      </div>
+
+      <h2>Recommended 2-Day Weekend Road Trip Plan from Pune</h2>
+      <p>Make the most of your Saturday and Sunday with this relaxed schedule:
+      <ul>
+        <li><strong>Saturday 06:00 AM:</strong> Depart Pune via Mumbai–Pune Expressway; stop near Lonavala or Khalapur food plaza for hot missal and filter coffee.</li>
+        <li><strong>Saturday 12:00 PM:</strong> Arrive at Raj Resort Kelva, park effortlessly in our free on-site compound, and check into your AC room.</li>
+        <li><strong>Saturday 01:00 PM – 04:00 PM:</strong> Enjoy a sumptuous coastal lunch followed by swimming pool laps, rain dance, and an afternoon nap.</li>
+        <li><strong>Saturday 05:00 PM – 07:00 PM:</strong> Stroll a short walk onto Kelva Beach for horse-buggy rides, sunset photography, and visits to historic <strong>Kelva Fort</strong>.</li>
+        <li><strong>Sunday 08:30 AM – 10:00 AM:</strong> Relish complimentary resort breakfast, take one last morning dip, check out at 10:00 AM, and stop by serene <strong>Shri Shitladevi Temple</strong> or <strong>Kelva Dam</strong> on your scenic return drive!</li>
+      </ul>
+      </p>
+
+      <div class="blog-callout">
+        <p><strong>🚗 Early Departure Pro-Tip for Pune Travelers:</strong> Leaving Pune before <strong>06:15 AM</strong> lets you cross the Thane–Ghodbunder stretch before peak urban traffic builds up, getting you to Kelva Beach just in time for the 12:00 PM check-in and fresh coastal lunch!</p>
+      </div>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>How long does it take to drive from Pune to Kelva Beach?</h4>
+        <p>Kelva Beach is approximately 240 km from Pune, taking roughly 5 to 6 hours via the Mumbai–Pune Expressway and NH48 (Mumbai–Ahmedabad Highway), depending on city transit timing.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Is free parking available at Raj Resort for guests driving from Pune or Navi Mumbai?</h4>
+        <p>Yes! Raj Resort provides complimentary, spacious, and secure on-site parking for all cars and SUVs, along with 24/7 power backup.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>What are the standard check-in and check-out timings at Raj Resort?</h4>
+        <p>Standard check-in time is 12:00 PM and check-out time is 10:00 AM. Every overnight room booking includes complimentary breakfast the next morning.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can guests from Pune or Navi Mumbai reach Kelva without driving?</h4>
+        <p>Yes. Travelers can board trains to Dadar or Borivali/Thane and catch direct Western Railway trains to Kelwa Road (~5 km from resort) or Palghar Station (~15 km from resort).</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How do I reserve a room ahead of my weekend road trip?</h4>
+        <p>Call our front desk directly on <a href="tel:+919890165286">+91 9890165286</a> or submit your check-in dates via our <a href="/contact">Contact Page</a> to lock in direct booking rates with zero middleman fees.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Trade Ferry Queues for Peaceful Coastal Shores!</h3>
+        <p>Book your direct AC room stay and pool getaway from Pune or Navi Mumbai at Raj Resort Kelva today.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Reserve Direct: +91 9890165286</a>
+      </div>
+    `,
+        image: '/images/build2.webp',
+        date: 'November 28, 2026',
+        author: 'Travel & Route Desk',
+        keywords: 'pune to kelva beach resort, beach resort near pune within 5 hours, navi mumbai to kelva beach weekend getaway, pune to palghar beach road trip, weekend beach resort from vashi panvel, best coastal drive from pune without ferry'
+    },
+    {
+        id: 55,
+        title: 'Best Restaurant in Kelva Beach for Agri-Koli Seafood, Pomfret Fry & Pure Veg Thalis at Raj Resort',
+        slug: 'best-restaurant-kelva-beach-agri-koli-seafood-pure-veg-thali',
+        summary: 'Craving authentic coastal seafood or wholesome pure veg food near Kelva Beach? Discover the in-house restaurant at Raj Resort serving fresh Pomfret, Surmai, Solkadhi, Konkani thalis, and separate veg/Jain meals.',
+        content: `
+      <p>A beach holiday in Palghar is incomplete without unforgettable coastal food. When families and friend groups search for where to eat near Kelva Beach, they often face an uncomfortable dilemma: small roadside shacks lack hygienic seating, air conditioning, and clean washrooms, while strict pure vegetarian or Jain family members struggle to find separate cookware alongside non-vegetarian seafood kitchens.</p>
+
+      <p>Inside <a href="/amenities"><strong>Raj Resort Kelva Beach</strong></a>, our welcoming in-house dining hall solves both challenges effortlessly. Loved by overnight room guests, one-day picnickers, and visiting travelers alike, Raj Resort pairs <strong>authentic Agri-Koli coastal seafood specialties</strong> with a <strong>dedicated pure vegetarian and Jain kitchen</strong>—all served steps away from our swimming pool and 50,000 sq. ft. lawns.</p>
+
+      <h2>What Makes Dining at Raj Resort Special?</h2>
+
+      <h3>1. Fresh Coastal Catch: Agri-Koli Seafood Specialties</h3>
+      <p>Palghar's coastline is renowned for some of Maharashtra's freshest daily seafood catches, and our experienced local chefs prepare every platter using freshly ground coconut, kokum, garlic, and roasted Agri-Koli masalas:
+      <ul>
+        <li><strong>Crispy Rava-Fried Surmai & Pomfret:</strong> Golden-seared kingfish and silver pomfret marinated in tangy lemon, turmeric, chili-garlic paste, and coated in crunchy semolina.</li>
+        <li><strong>Authentic Fish Curry & Prawns Masala:</strong> Rich, aromatic coastal curries balanced with sour <em>kokum</em>, served hot alongside steamed rice and hand-patted <em>bhakri</em>.</li>
+        <li><strong>Signature Chicken Handi & Dry Sukka:</strong> Slow-cooked, spice-infused home-style Maharashtrian chicken dishes perfect for group feasts.</li>
+        <li><strong>Chilled Homemade Solkadhi:</strong> Every coastal meal shines brighter with refreshing pink Solkadhi crafted from fresh coconut milk, kokum petals, green chili, and coriander.</li>
+      </ul>
+      </p>
+
+      <div class="my-6 text-center">
+        <img src="/images/restaurant.webp" alt="Spacious clean family dining restaurant inside Raj Resort Kelva Beach Palghar" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Clean, spacious dining hall at Raj Resort designed for families, large groups, and weekend travelers</p>
+      </div>
+
+      <h3>2. Strict Separate Pure Veg & Jain Dining Comfort</h3>
+      <p>In mixed families and corporate groups, everyone deserves to dine together comfortably without compromising dietary beliefs. At Raj Resort, vegetarian and Jain dishes are prepared with <strong>separate cookware and dedicated preparation care</strong>:
+      <ul>
+        <li><strong>Maharashtrian Rustic Favorites:</strong> Hot <em>Pithla-Bhakri</em>, spiced <em>Kanda Poha</em>, fiery Kolhapuri <em>Misal Pav</em>, and seasonal stir-fried vegetables.</li>
+        <li><strong>Rich North Indian Classics:</strong> Creamy <em>Paneer Butter Masala</em>, fragrant <em>Dal Tadka</em>, <em>Jeera Rice</em>, fluffy chapatis, crunchy papad, and freshly tossed salads.</li>
+        <li><strong>Jain Customizations:</strong> Delicious sattvik curries and dals freshly cooked without onion, garlic, or root vegetables upon advance request.</li>
+      </ul>
+      </p>
+
+      <div class="my-6 text-center">
+        <img src="/images/reataurant4.webp" alt="Freshly prepared coastal and multi-cuisine dining spreads at Raj Resort Kelva" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Enjoy welcoming multi-cuisine group dining steps away from the swimming pool and gardens</p>
+      </div>
+
+      <h3>3. Hearty Morning Breakfast & Evening High Tea Rituals</h3>
+      <p>Every overnight guest booking one of our <a href="/rooms">AC Rooms</a> (from ₹3,000/day for Economic to ₹10,000/day for Big Family Rooms) wakes up to <strong>complimentary next-morning breakfast</strong>. Whether it is steaming ginger chai, coffee, crisp Poha, or Misal Pav before an early morning beach walk, your day starts energized. For evening hunger after swimming, our kitchen serves hot onion/potato bhajiyas with masala tea.</p>
+
+      <h2>Dining Options & Meal Package Comparison at Raj Resort</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Dining Experience</th>
+              <th>What Is Included</th>
+              <th>Best For</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Complimentary Room Breakfast</strong></td>
+              <td>Fresh morning breakfast items (e.g., Poha / Misal) + hot tea/coffee</td>
+              <td>All overnight AC Economic, Standard, Deluxe & Big Family Room guests</td>
+            </tr>
+            <tr>
+              <td><strong>1-Day Picnic Buffet Plan</strong></td>
+              <td>Morning breakfast, unlimited veg or non-veg buffet lunch & evening high tea</td>
+              <td>Families, college students & corporate groups (₹650–₹1,000 range)</td>
+            </tr>
+            <tr>
+              <td><strong>Custom Coastal Dinner</strong></td>
+              <td>Freshly prepared seafood fries, chicken curries, pure veg & Jain dishes</td>
+              <td>Overnight weekend guests dining under breezy garden palms</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blog-callout">
+        <p><strong>🍽️ Group Dining Pro-Tip:</strong> Traveling with a group of 15+ friends, family members, or colleagues? Inform our kitchen team 24 hours before arrival at <a href="tel:+919890165286"><strong>+91 9890165286</strong></a> if you want specific catches like whole Pomfret/Surmai or strict Jain meals kept piping hot for your exact arrival time!</p>
+      </div>
+
+      <h2>Full-Day Culinary Flow for Day Picnics & Weekend Guests</h2>
+      <p>Whether you check in for an overnight seaside break or book a one-day family picnic, mealtimes follow a smooth, satisfying rhythm:
+      <ul>
+        <li><strong>09:00 AM – 10:30 AM (Breakfast):</strong> Fresh morning Kanda Poha, spicy Kolhapuri Misal Pav, or light breakfast favorites paired with hot ginger tea and coffee before heading to the pool.</li>
+        <li><strong>01:00 PM – 02:30 PM (Grand Coastal & Veg Lunch):</strong> Freshly cooked hot rotis, bhakris, rich coastal fish curries or paneer gravies, dal tadka, steamed rice, papad, pickle, salad, and soothing Solkadhi.</li>
+        <li><strong>04:30 PM – 05:30 PM (Evening High Tea):</strong> Piping-hot masala chai paired with crispy golden onion or potato bhajiyas right before your sunset stroll onto Kelva Beach.</li>
+        <li><strong>08:30 PM – 10:30 PM (Starlit Dinner):</strong> Wholesome home-style dinner spreads enjoyed after breezy lawn walks, with quiet air-conditioned rooms just steps away.</li>
+      </ul>
+      </p>
+
+      <h2>Hygienic Dining Right Beside Pool, Lawns & Beach</h2>
+      <p>After enjoying lunch in our clean, breezy dining spaces, guests do not have to climb back into hot cars. Walk straight out to relax in shaded corners of our <a href="/gallery">50,000 sq. ft. gardens</a>, take an afternoon break in your air-conditioned room, or stroll two minutes onto Kelva Beach for sunset. Getting here is simple via NH48 or Kelwa Road Station—see exact route maps on our <a href="/location">Location Page</a>.</p>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>Is pure vegetarian and Jain food cooked separately at Raj Resort Kelva?</h4>
+        <p>Yes! We maintain separate cooking utensils and dedicated preparation practices for pure vegetarian and Jain meals so vegetarian families can dine with complete comfort.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Is next-morning breakfast included with overnight room bookings?</h4>
+        <p>Yes. All four AC room categories at Raj Resort (Economic, Standard, Deluxe, and Big Family Room) include complimentary next-morning breakfast.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Do one-day picnic packages at Raj Resort include all meals?</h4>
+        <p>Yes, our 1-day picnic packages include welcome/morning breakfast, unlimited veg or non-veg buffet lunch, and evening tea with snacks alongside pool and rain dance access.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>What non-vegetarian coastal dishes are popular at the resort restaurant?</h4>
+        <p>Guests love our traditional Konkani and Agri-Koli dishes, especially crispy fried Surmai and Pomfret, fish curry with bhakri, chicken handi, and refreshing Solkadhi.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can we customize food spice levels for kids and senior citizens?</h4>
+        <p>Absolutely! Our in-house chefs gladly prepare mildly spiced dishes, khichdi, dal-rice, and soft rotis tailored for young children and elderly guests—call <a href="tel:+919890165286">+91 9890165286</a> or message us via our <a href="/contact">Contact Page</a>.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Taste Authentic Coastal & Pure Veg Hospitality at Raj Resort!</h3>
+        <p>Reserve your AC room stay or 1-day picnic feast just steps from Kelva Beach.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Book Dining & Stay: +91 9890165286</a>
+      </div>
+    `,
+        image: '/images/restaurant.webp',
+        date: 'December 1, 2026',
+        author: 'Culinary & Hospitality Desk',
+        keywords: 'best seafood restaurant in kelva beach, agri koli food in palghar kelva, pomfret surmai thali kelva beach, resort with best food in kelva beach, konkani seafood and pure veg restaurant palghar, homemade coastal food resort kelva'
+    }
 ];
