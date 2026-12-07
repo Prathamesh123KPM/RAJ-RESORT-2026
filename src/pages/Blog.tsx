@@ -46,7 +46,7 @@ export default function Blog() {
                     "description": post.summary,
                     "datePublished": safeISODate(post.date),
                     "url": `https://rajresortkelva.com/blog/${post.slug}`,
-                    "image": post.image
+                    "image": post.image.startsWith('http') ? post.image : `https://rajresortkelva.com${post.image.startsWith('/') ? '' : '/'}${post.image}`
                 }))
             },
             {

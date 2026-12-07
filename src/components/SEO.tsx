@@ -20,6 +20,9 @@ export default function SEO({
 }: SEOProps) {
   const location = useLocation();
   const url = `https://rajresortkelva.com${location.pathname === '/' ? '' : location.pathname}`;
+  const absoluteImage = image.startsWith('http')
+    ? image
+    : `https://rajresortkelva.com${image.startsWith('/') ? '' : '/'}${image}`;
 
   useEffect(() => {
     // 1. Update document title
@@ -46,7 +49,7 @@ export default function SEO({
     // 3. Open Graph (OG) Tags for social sharing (WhatsApp, Facebook, etc.)
     setMetaTag('property', 'og:title', title);
     setMetaTag('property', 'og:description', description);
-    setMetaTag('property', 'og:image', image);
+    setMetaTag('property', 'og:image', absoluteImage);
     setMetaTag('property', 'og:image:width', '1200');
     setMetaTag('property', 'og:image:height', '630');
     setMetaTag('property', 'og:url', url);
@@ -58,7 +61,7 @@ export default function SEO({
     setMetaTag('name', 'twitter:card', 'summary_large_image');
     setMetaTag('name', 'twitter:title', title);
     setMetaTag('name', 'twitter:description', description);
-    setMetaTag('name', 'twitter:image', image);
+    setMetaTag('name', 'twitter:image', absoluteImage);
 
     // 5. Schema.org JSON-LD structured data injection
     // Remove any existing dynamic schema element
@@ -91,7 +94,7 @@ export default function SEO({
         schemaElement.remove();
       }
     };
-  }, [title, description, keywords, image, type, url, schema]);
+  }, [title, description, keywords, absoluteImage, type, url, schema]);
 
   return null;
 }

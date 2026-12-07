@@ -81,7 +81,7 @@ export default function BlogPost() {
             },
             "headline": post.title,
             "description": post.summary,
-            "image": post.image,
+            "image": post.image.startsWith('http') ? post.image : `https://rajresortkelva.com${post.image.startsWith('/') ? '' : '/'}${post.image}`,
             "datePublished": safeISODate(post.date),
             "dateModified": safeISODate(post.date),
             "keywords": post.keywords || `${post.title}, raj resort kelva, kelva beach resort`,

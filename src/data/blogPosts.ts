@@ -5330,4 +5330,408 @@ export const blogPosts: BlogPostData[] = [
         author: 'Culinary & Hospitality Desk',
         keywords: 'best seafood restaurant in kelva beach, agri koli food in palghar kelva, pomfret surmai thali kelva beach, resort with best food in kelva beach, konkani seafood and pure veg restaurant palghar, homemade coastal food resort kelva'
     }
+    ,{
+        id: 56,
+        title: 'Best Beach Resort Near Boisar MIDC & Tarapur: Business Stays, Wi-Fi & Executive Rooms in Palghar',
+        slug: 'best-resort-near-boisar-midc-tarapur-business-stay-palghar',
+        summary: 'Visiting Boisar MIDC, Tarapur Industrial Area, or Palghar on work? Stay in peaceful AC rooms at Raj Resort Kelva Beach with free Wi-Fi, 24/7 power backup, complimentary breakfast, and secure parking.',
+        content: `
+      <p>Every week, hundreds of plant engineers, corporate auditors, safety consultants, vendor teams, and project managers travel to the <strong>Boisar–Tarapur MIDC</strong> and Palghar district for factory inspections, client meetings, and commissioning assignments. Yet finding clean, reliable accommodation near industrial hubs often forces business travelers into cramped highway lodges lacking quiet rest, dependable power backup, or wholesome morning meals.</p>
+
+      <p>Instead of settling for concrete roadside hotels, smart visiting professionals choose a peaceful coastal basecamp just down the road: <a href="/rooms"><strong>Raj Resort at Kelva Beach, Palghar</strong></a>. Surrounded by cooling sea breezes and lush greenery, Raj Resort combines quiet air-conditioned rooms, free Wi-Fi, 24/7 power backup, and complimentary breakfast with easy access across Palghar and Boisar.</p>
+
+      <h2>Why Business Travelers Near Boisar & Tarapur Prefer Raj Resort</h2>
+
+      <h3>1. Quiet, Comfortable AC Rooms Starting at ₹3,000/Day</h3>
+      <p>After long hours inside manufacturing plants or client conference rooms, quality sleep makes every work trip smoother. Raj Resort offers clean, well-maintained air-conditioned accommodations tailored to solo professionals and visiting project teams:
+      <ul>
+        <li><strong>AC Economic Room (₹3,000/day):</strong> 150 sq. ft. budget-friendly room featuring crisp AC, attached modern bathroom, free Wi-Fi, daily housekeeping, and complimentary morning breakfast.</li>
+        <li><strong>AC Standard Room (₹3,500/day):</strong> 200 sq. ft. room adding cable TV and extra floor space for luggage and laptop work.</li>
+        <li><strong>AC Deluxe Room (₹4,200/day):</strong> 250 sq. ft. executive comfort with upgraded bedding, mini fridge, free Wi-Fi, and cable TV.</li>
+        <li><strong>AC Big Family / Team Room (₹10,000/day):</strong> 400+ sq. ft. multi-bed layout ideal when 6 to 8 engineers, technicians, or training batches travel together.</li>
+      </ul>
+      </p>
+
+      <div class="my-6 text-center">
+        <img src="/images/rooms/super-deluxe.webp" alt="Clean air-conditioned room with comfortable bedding at Raj Resort Kelva Beach Palghar" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Quiet, spotless AC rooms with free Wi-Fi and daily housekeeping for visiting professionals</p>
+      </div>
+
+      <h3>2. Free Wi-Fi, 24/7 Power Backup & Secure Parking</h3>
+      <p>Work travel demands dependable basics without unpleasant surprises:
+      <ul>
+        <li><strong>24/7 Power Backup:</strong> Keep laptops charged, AC cooling steady, and evening video calls uninterrupted throughout your stay.</li>
+        <li><strong>Free High-Speed Wi-Fi:</strong> File daily site reports, join online standups, and sync project documentation right from your room or shaded lawn seating.</li>
+        <li><strong>Complimentary Secure On-Site Parking:</strong> Dedicated gated parking for company cars, SUVs, and utility vehicles with round-the-clock peace of mind.</li>
+      </ul>
+      Explore all on-site conveniences on our <a href="/amenities">Amenities Page</a>.</p>
+
+      <h3>3. Complimentary Breakfast & Home-Style Coastal or Veg Meals</h3>
+      <p>Skip searching for clean breakfast spots before an early morning plant shift. Every overnight booking at Raj Resort includes <strong>complimentary next-morning breakfast</strong>, alongside fresh lunch and dinner choices cooked in our clean in-house kitchen. Whether your team prefers wholesome pure vegetarian and Jain curries, light dal-rice, or fresh Palghar seafood after work, meals are served warm and fresh on schedule.</p>
+
+      <div class="my-6 text-center">
+        <img src="/images/rooms/acroom.webp" alt="Budget-friendly AC Economic Room for solo business guests near Palghar and Boisar" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Affordable AC Economic Rooms designed for practical weekday and multi-night corporate visits</p>
+      </div>
+
+      <h3>4. Unwind by the Pool & Beach After Client Meetings</h3>
+      <p>Why stare at four hotel walls every evening? Finish your site visit, return to Raj Resort, take a refreshing swim in our chlorinated pool, walk across our 50,000 sq. ft. gardens, or stroll a few minutes onto tranquil Kelva Beach for fresh sea air before dinner. Browse real campus spaces in our <a href="/gallery">Photo Gallery</a>.</p>
+
+      <h2>Practical Check-In Tips for Visiting Corporate Teams</h2>
+      <p>Standard check-in starts at <strong>12:00 PM</strong> and check-out is at <strong>10:00 AM</strong>. To streamline weekday arrivals across Palghar and Boisar:
+      <ul>
+        <li><strong>Early & Late Arrivals:</strong> Let our desk know your scheduled shift or Western Railway train timing in advance so room keys and fresh meals are ready smoothly.</li>
+        <li><strong>Multi-Day Bookings & Laundry-Friendly Routine:</strong> Daily housekeeping keeps every AC room crisp across week-long factory audits or annual shutdown visits.</li>
+        <li><strong>Group Billing & Direct Inquiries:</strong> Avoid third-party hotel markups and confirm multiple rooms directly via our transparent <a href="/rooms">Rooms Page</a> or reception line.</li>
+      </ul>
+      </p>
+
+      <h2>Business Stay Checklist: Raj Resort vs. Typical Highway Lodges</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Feature</th>
+              <th>Raj Resort Kelva Beach</th>
+              <th>Standard Roadside Lodge</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Surroundings & Noise</strong></td>
+              <td>Gated 50,000 sq. ft. green lawns steps from Kelva Beach</td>
+              <td>Highway traffic noise and zero open greenery</td>
+            </tr>
+            <tr>
+              <td><strong>Included Morning Meal</strong></td>
+              <td>Complimentary next-morning breakfast included</td>
+              <td>Often excluded or limited tea stalls</td>
+            </tr>
+            <tr>
+              <td><strong>Power & Connectivity</strong></td>
+              <td>Free Wi-Fi + 24/7 power backup across resort</td>
+              <td>Frequent interruptions during peak load</td>
+            </tr>
+            <tr>
+              <td><strong>Evening Relaxation</strong></td>
+              <td>Swimming pool, garden walks & calm coastal breeze</td>
+              <td>No recreational space after office hours</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blog-callout">
+        <p><strong>🚆 Convenient Rail & Road Access:</strong> Raj Resort sits cleanly connected across Palghar district via NH48, approximately <strong>5 km from Kelwa Road Station</strong> and <strong>15 km from Palghar Station</strong> on the Western Railway main line—making commutes to Palghar, Boisar, and Mumbai effortless. View directions on our <a href="/location">Location Page</a>.</p>
+      </div>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>Does Raj Resort provide Wi-Fi and 24/7 power backup for work travelers?</h4>
+        <p>Yes! All rooms include complimentary Wi-Fi access, and the entire resort is supported by 24/7 power backup so work calls and laptop charging remain uninterrupted.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Is morning breakfast included in the weekday room tariff?</h4>
+        <p>Yes, every overnight booking across Economic (₹3,000), Standard (₹3,500), Deluxe (₹4,200), and Big Family Rooms (₹10,000) includes complimentary next-morning breakfast.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can corporate teams from Boisar or Tarapur book multiple rooms or team picnics?</h4>
+        <p>Yes! We host both multi-night corporate stays and 1-day company outings with buffet meals, swimming pool, rain dance, and 50,000 sq. ft. lawns for team games.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Is safe parking available for company vehicles and rental cabs?</h4>
+        <p>Yes, Raj Resort provides complimentary, spacious gated on-site parking for private cars, company SUVs, and cabs.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How do companies reserve executive rooms or request corporate group availability?</h4>
+        <p>Call our front desk directly on <a href="tel:+919890165286">+91 9890165286</a> or submit your check-in dates through our <a href="/contact">Contact Page</a> for fast room confirmation.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Upgrade Your Next Palghar or Boisar Business Trip!</h3>
+        <p>Trade noisy roadside hotels for clean AC rooms, free Wi-Fi, complimentary breakfast, and refreshing sea air at Raj Resort.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Book Executive Stay: +91 9890165286</a>
+      </div>
+    `,
+        image: '/images/rooms/super-deluxe.webp',
+        date: 'December 3, 2026',
+        author: 'Corporate Hospitality Desk',
+        keywords: 'resort near boisar midc, hotel near tarapur midc palghar, business stay near boisar railway station, executive ac rooms in palghar with wifi, peaceful resort stay near boisar industrial area, hotel near palghar with breakfast and parking'
+    },
+    {
+        id: 57,
+        title: 'Midweek Beach Workation & Peaceful Daycation Near Mumbai: Wi-Fi, Power Backup & Pool at Kelva',
+        slug: 'midweek-beach-workation-daycation-resort-near-mumbai-kelva',
+        summary: 'Need a refreshing weekday escape from Mumbai or Thane? Discover why a Monday-to-Thursday workation or daycation at Raj Resort Kelva gives you empty beaches, free Wi-Fi, pool dips, and AC comfort from ₹3,000/day.',
+        content: `
+      <p>Working from home inside a cramped apartment in Mumbai, Thane, or Navi Mumbai gets exhausting quickly—construction noise outside your window, endless delivery notifications, and zero separation between desk hours and personal life. Yet waiting only for packed Saturday–Sunday trips means fighting weekend crowds wherever you travel.</p>
+
+      <p>The smartest travel trend for remote professionals, writers, startup teams, and flexible couples is the <strong>midweek beach workation</strong>. Just 90 to 120 minutes north of Mumbai via NH48 or a direct Western Railway train to Kelwa Road, <a href="/rooms"><strong>Raj Resort Kelva Beach</strong></a> transforms ordinary Mondays through Thursdays into deeply restorative, scenic coastal workdays.</p>
+
+      <h2>What Makes Raj Resort Ideal for a Midweek Workation?</h2>
+
+      <h3>1. Calm Weekday Beaches Just a Short Walk Away</h3>
+      <p>While beaches sparkle with playful energy on Saturdays, Monday through Thursday mornings belong almost exclusively to gentle sea breezes, Casuarina trees, and fishermen bringing in fresh catches. Finish your morning standup call, close your laptop at 5:00 PM, and step out onto nearly empty sands within minutes—zero weekend parking chaos, zero traffic stress.</p>
+
+      <div class="my-6 text-center">
+        <img src="/images/pool2.webp" alt="Tranquil swimming pool surrounded by palm trees on a calm weekday at Raj Resort Kelva" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Serene poolside calm and open air between remote meetings during peaceful weekday stays</p>
+      </div>
+
+      <h3>2. Work-Ready Comfort: AC, Free Wi-Fi & 24/7 Power Backup</h3>
+      <p>A productive workation relies on zero friction. Every stay at Raj Resort includes:
+      <ul>
+        <li><strong>Complimentary Wi-Fi Access:</strong> Stay connected across emails, Slack, and client calls without burning through mobile hotspots.</li>
+        <li><strong>24/7 Power Backup:</strong> Reliable electricity keeps high-efficiency air conditioning, charging points, and lighting running smoothly around the clock.</li>
+        <li><strong>Quiet Green Lawns:</strong> Take audio calls while pacing gently across 50,000 sq. ft. of shaded garden spaces instead of staring at blank walls.</li>
+        <li><strong>Mini Fridge in AC Deluxe Rooms (₹4,200/day):</strong> Keep cold water, fresh fruit, and evening snacks chilled right inside your 250 sq. ft. suite, or choose crisp budget comfort with AC Economic (₹3,000/day) and AC Standard (₹3,500/day) rooms.</li>
+      </ul>
+      View full resort features on our <a href="/amenities">Amenities Page</a>.</p>
+
+      <div class="my-6 text-center">
+        <img src="/images/rooms/garden-view.webp" alt="Lush peaceful landscaped lawns surrounded by coconut palms at Raj Resort Kelva Beach" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">50,000 sq. ft. of serene garden lawns for mindful coffee breaks and post-work strolls</p>
+      </div>
+
+      <h3>3. Zero Cooking Chores: Breakfast Included + Fresh In-House Meals</h3>
+      <p>The hidden drain of working from home is spending two hours daily chopping, cooking, and washing dishes. At Raj Resort, <strong>complimentary next-morning breakfast</strong> comes included with your room tariff. Need a hot lunch between meetings or masala tea with pakoras at 4:30 PM? Our in-house dining hall cooks fresh pure veg, Jain, and Konkani coastal meals so your entire evening stays free for swimming and sunsets. See campus glimpses in our <a href="/gallery">Gallery</a>.</p>
+
+      <h2>Weekend vs. Midweek: Why Monday–Thursday Wins for Clarity</h2>
+      <p>Choosing a weekday stay gives solo creators, engineering managers, and couples distinct advantages over rushed weekend trips:
+      <ul>
+        <li><strong>Uncrowded Pool & Lawn Access:</strong> Enjoy quiet morning dips or shaded reading time on our 50,000 sq. ft. lawns without festival or weekend crowd noise.</li>
+        <li><strong>Stress-Free Travel from Mumbai & Thane:</strong> NH48 (Western Express Highway) moves much faster midweek after crossing Virar, while Dahanu/Palghar local trains run smoothly throughout the day to Kelwa Road Station (~5 km away).</li>
+        <li><strong>Clear Pricing Without Weekend Chaos:</strong> Lock in straightforward room rates starting from ₹3,000/day (AC Economic), ₹3,500/day (AC Standard), or ₹4,200/day (AC Deluxe) with complimentary next-morning breakfast included—transparent details are listed on our <a href="/rooms">Rooms & Tariffs Page</a>.</li>
+      </ul>
+      </p>
+
+      <h2>Sample Midweek Workation Daily Rhythm at Kelva</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Time Window</th>
+              <th>Activity</th>
+              <th>Coastal Workation Benefit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>07:00 AM – 08:30 AM</strong></td>
+              <td>Sunrise walk on empty Kelva Beach + tea</td>
+              <td>Fresh ocean oxygen boosts focus before logging in</td>
+            </tr>
+            <tr>
+              <td><strong>08:45 AM – 09:30 AM</strong></td>
+              <td>Complimentary resort breakfast</td>
+              <td>Zero kitchen prep; hot Poha, Misal, and coffee ready</td>
+            </tr>
+            <tr>
+              <td><strong>09:30 AM – 01:30 PM</strong></td>
+              <td>Deep focus work block in quiet AC room</td>
+              <td>Cool temperature, reliable power & peaceful garden silence</td>
+            </tr>
+            <tr>
+              <td><strong>01:30 PM – 02:30 PM</strong></td>
+              <td>Fresh home-style lunch & short stroll</td>
+              <td>Balanced veg/coastal meals without leaving property</td>
+            </tr>
+            <tr>
+              <td><strong>02:30 PM – 05:30 PM</strong></td>
+              <td>Afternoon calls & project wrap-up</td>
+              <td>Steady connectivity; shaded outdoor options available</td>
+            </tr>
+            <tr>
+              <td><strong>05:30 PM – 07:30 PM</strong></td>
+              <td>Swimming pool laps & beach sunset</td>
+              <td>Instant mental reset steps away from your room</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blog-callout">
+        <p><strong>💡 Short Daycation Option:</strong> Can't stay overnight? Book a relaxing midweek <strong>1-Day Picnic / Daycation</strong> with swimming pool, rain dance, gardens, morning breakfast, lunch buffet, and high tea—or catch a direct Western Railway train from Mumbai to Kelwa Road (~5 km away). Check our <a href="/location">Location Page</a> for train and NH48 driving routes.</p>
+      </div>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>Is Raj Resort peaceful enough during weekdays for remote work calls?</h4>
+        <p>Yes! Weekdays (Monday to Thursday) are remarkably serene at Kelva Beach and inside our gated 50,000 sq. ft. grounds, offering quiet rooms away from weekend group rush.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Do all rooms include free Wi-Fi and power backup?</h4>
+        <p>Yes, complimentary Wi-Fi is included across AC rooms, backed by 24/7 resort power backup for AC units and laptop charging.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>What are the overnight room rates for solo professionals or couples?</h4>
+        <p>Direct tariffs start at ₹3,000/day for AC Economic, ₹3,500/day for AC Standard, and ₹4,200/day for AC Deluxe rooms (each for 2 persons with complimentary next-morning breakfast).</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>What are the check-in and check-out times at Raj Resort?</h4>
+        <p>Standard check-in is 12:00 PM and check-out is 10:00 AM. You can coordinate arrival plans or extended multi-night stays directly with our reception desk.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How do I book a quiet midweek stay or daycation directly?</h4>
+        <p>Call us on <a href="tel:+919890165286">+91 9890165286</a> or send your preferred weekday dates via our <a href="/contact">Contact Page</a>.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Swap City Traffic for Coastal Calm This Week!</h3>
+        <p>Log in beside coconut palms, cool down in the pool at 5 PM, and enjoy uncrowded Kelva sunsets.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Book Weekday Escape: +91 9890165286</a>
+      </div>
+    `,
+        image: '/images/pool2.webp',
+        date: 'December 5, 2026',
+        author: 'Lifestyle & Travel Desk',
+        keywords: 'workation beach resort near mumbai, peaceful weekday resort near mumbai, resort near mumbai with wifi and power backup, daycation resort palghar kelva beach, quiet beach stay from mumbai weekdays, remote work resort near thane'
+    },
+    {
+        id: 58,
+        title: 'Senior-Citizen & Family Reunion Friendly Beach Resort Near Mumbai: Peaceful Stays at Raj Resort Kelva',
+        slug: 'senior-citizen-friendly-family-reunion-anniversary-resort-kelva-beach',
+        summary: 'Planning a parents’ anniversary, multi-generation family reunion, or relaxing trip with elderly grandparents? See why Raj Resort Kelva offers flat walking beach access, 50,000 sq. ft. lawns, doctor on call, and mild veg meals.',
+        content: `
+      <p>Organizing a holiday that brings together three generations—grandparents, parents, and playful grandchildren—takes thoughtful planning. Steep hillside resorts in Lonavala or Mahabaleshwar involve exhausting flights of stairs that strain senior knees, while rocky beaches in South Konkan require tricky cliff descents or bumpy ferry transfers that make elderly travel uncomfortable.</p>
+
+      <p>Whether you are celebrating a <strong>25th or 50th wedding anniversary</strong>, hosting an emotional <strong>joint-family reunion</strong>, or simply giving elderly parents a gentle breath of fresh ocean air, <a href="/rooms"><strong>Raj Resort Kelva Beach</strong></a> in Palghar offers rare comfort, accessibility, and warmth just 2.5 to 3 hours from Mumbai.</p>
+
+      <h2>Why Elderly Guests & Multi-Gen Families Love Raj Resort</h2>
+
+      <h3>1. Gentle, Flat Walking Access to Kelva Beach & Resorts Grounds</h3>
+      <p>Accessibility transforms a stressful trip into an effortless memory. Both our gated resort campus and the pathway to Kelva Beach sit on <strong>flat, even coastal terrain</strong> without steep hills or strenuous climbs. Grandparents can comfortably take gentle evening walks across our 50,000 sq. ft. grassy gardens, sit under breezy palms watching the kids play, or visit the flat sandy shore just a short stroll away.</p>
+
+      <div class="my-6 text-center">
+        <img src="/images/rooms/garden-view.webp" alt="Flat accessible lush green lawn pathways ideal for senior citizens and multi-gen walks at Raj Resort" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Even, well-kept garden paths make morning and evening walks effortless for senior family members</p>
+      </div>
+
+      <h3>2. Doctor on Call, 24/7 Power Backup & Safe Gated Security</h3>
+      <p>Traveling with senior citizens means prioritizing safety and preparedness at every hour. Raj Resort provides essential reassuring support right on site:
+      <ul>
+        <li><strong>Doctor on Call:</strong> Prompt medical assistance is readily accessible whenever needed, giving families total peace of mind.</li>
+        <li><strong>24/7 Power Backup:</strong> Continuous electricity ensures air conditioning, room lighting, and medical devices never face sudden interruptions.</li>
+        <li><strong>Vehicle-Free Interior Lawns & Free Parking:</strong> Park private cars cleanly inside our secure compound near the buildings so elderly parents step easily from car seats into cool AC rooms.</li>
+      </ul>
+      Review all guest safety and comfort services on our <a href="/amenities">Amenities Page</a>.</p>
+
+      <h3>3. Stay Together in AC Big Family Rooms or Adjacent Suites</h3>
+      <p>Half the joy of a family reunion happens late at night chatting with cousins, aunts, uncles, and grandparents:
+      <ul>
+        <li><strong>AC Big Family Room (₹10,000/day for min. 8 guests):</strong> Over 400 sq. ft. of shared space featuring multiple comfortable beds, seating area, cable TV, and AC—letting extended branches stay together under one roof for ₹1,250 per head!</li>
+        <li><strong>Private AC Deluxe & Standard Rooms (₹3,500–₹4,200/day):</strong> Give grandparents their own calm, air-conditioned sanctuary (with mini fridge in Deluxe suites for storing personal fruits or medicines) right alongside the family group.</li>
+      </ul>
+      Every room tariff includes <strong>complimentary next-morning breakfast</strong>.</p>
+
+      <div class="my-6 text-center">
+        <img src="/images/rooms/family-room.webp" alt="Spacious multi-bed AC Big Family Room for joint family reunions at Raj Resort Kelva" loading="lazy" decoding="async" class="rounded-2xl shadow-lg mx-auto w-full max-w-2xl object-cover h-72 md:h-96" />
+        <p class="text-xs text-gray-500 mt-2">Generous AC Big Family Room allowing grandparents, parents, and kids to bond comfortably together</p>
+      </div>
+
+      <h3>4. Mild Home-Style Food, Pure Veg & Jain Comfort</h3>
+      <p>Dietary comfort keeps elderly stomachs happy throughout a vacation. Alongside coastal Maharashtrian seafood specialties for younger foodies, our dedicated vegetarian cooking setup gladly prepares <strong>light, low-oil, mildly spiced dishes</strong>—such as warm khichdi, soft phulkas, simple dal-rice, Pithla-Bhakri, and strict onion-free/garlic-free Jain preparations upon request.</p>
+
+      <h3>5. Peaceful Spiritual Sightseeing Just Minutes Away</h3>
+      <p>Add heartfelt cultural moments to your parents' getaway with effortless nearby drives:
+      <ul>
+        <li><strong>Shri Shitladevi Temple (Kelva):</strong> An ancient, revered coastal shrine surrounded by peaceful greenery and temple ponds—always cherished by elderly visitors.</li>
+        <li><strong>Kelva Dam & Sunset Shoreline:</strong> Enjoy tranquil waterside views or relaxed sunset moments watching grandchildren ride camels along Kelva Beach.</li>
+      </ul>
+      Plan smooth door-to-door travel via NH48 or Kelwa Road Station using our <a href="/location">Location Guide</a> and preview spaces in our <a href="/gallery">Gallery</a>.</p>
+
+      <h2>Planning a Stress-Free 2-Day Itinerary with Elderly Parents</h2>
+      <p>Keeping the schedule unhurried lets everyone savor coastal tranquility without fatigue:
+      <ul>
+        <li><strong>Day 1 Afternoon:</strong> Arrive by 12:00 PM check-in, settle grandparents comfortably into cool AC rooms, and share an unhurried home-style lunch in our clean dining hall.</li>
+        <li><strong>Day 1 Sunset:</strong> Stroll leisurely across flat village paths onto Kelva Beach around 05:00 PM as golden light softens the shore and cool ocean breezes pick up.</li>
+        <li><strong>Day 2 Morning:</strong> Enjoy complimentary morning breakfast together, visit peaceful <strong>Shri Shitladevi Temple</strong> or serene <strong>Kelva Dam</strong> before 10:00 AM check-out, and stop for fresh Palghar chickoos on the drive home.</li>
+      </ul>
+      </p>
+
+      <h2>Multi-Generational Comfort Summary</h2>
+
+      <div class="blog-table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Age Group</th>
+              <th>Favorite Spot at Raj Resort</th>
+              <th>Why They Love It</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Grandparents & Seniors</strong></td>
+              <td>50,000 sq. ft. Gardens, Calm Rooms & Shitladevi Temple</td>
+              <td>Flat terrain, mild satvik food, mini fridge & doctor on call</td>
+            </tr>
+            <tr>
+              <td><strong>Parents & Couples</strong></td>
+              <td>Poolside Lounging, Coastal Dining & Beach Walks</td>
+              <td>Zero cooking stress, affordable AC Deluxe suites & free parking</td>
+            </tr>
+            <tr>
+              <td><strong>Kids & Teenagers</strong></td>
+              <td>Swimming Pool, Rain Dance & Cricket Lawns</td>
+              <td>Shallow pool end, lively music & safe gated play fields</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="blog-callout">
+        <p><strong>🎂 Anniversary Surprise Tip:</strong> Planning a milestone parents' anniversary dinner or cake-cutting under the stars on our illuminated garden lawn? Speak with our hospitality team ahead of arrival at <a href="tel:+919890165286"><strong>+91 9890165286</strong></a> to arrange custom lawn seating and fresh group dining spreads!</p>
+      </div>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <div class="blog-faq-item">
+        <h4>Is Raj Resort suitable for senior citizens who avoid steep stairs or hills?</h4>
+        <p>Yes! Unlike hill-station resorts, Raj Resort sits on flat coastal land with gentle level garden pathways and easy car drop-off near rooms and dining spaces.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Is medical help available nearby in case an elderly guest feels unwell?</h4>
+        <p>Yes, Raj Resort provides prompt Doctor on Call assistance alongside 24/7 power backup and caring on-site staff.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>Can the kitchen prepare low-spice, mild vegetarian, or Jain food for seniors?</h4>
+        <p>Yes! We maintain separate vegetarian cooking care and gladly prepare low-spice khichdi, dal-rice, phulkas, and Jain meals without onion or garlic upon request.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How many people can stay together in the AC Big Family Room?</h4>
+        <p>The AC Big Family Room accommodates a minimum of 8 guests comfortably with multiple beds and a seating area at ₹10,000/day including complimentary morning breakfast.</p>
+      </div>
+
+      <div class="blog-faq-item">
+        <h4>How do we book multiple adjacent rooms for a family reunion or anniversary?</h4>
+        <p>Call our booking desk directly on <a href="tel:+919890165286">+91 9890165286</a> or submit your family headcount via our <a href="/contact">Contact Page</a> so we can reserve nearby rooms together.</p>
+      </div>
+
+      <div class="blog-cta-box">
+        <h3>Plan a Heartwarming Family Reunion at Raj Resort Kelva!</h3>
+        <p>Create cherished memories across three generations with flat beach access, peaceful gardens, and caring coastal hospitality.</p>
+        <a href="tel:+919890165286" class="blog-cta-btn">Reserve Family Stay: +91 9890165286</a>
+      </div>
+    `,
+        image: '/images/rooms/garden-view.webp',
+        date: 'December 7, 2026',
+        author: 'Family Hospitality Team',
+        keywords: 'senior citizen friendly beach resort near mumbai, resort for elderly parents near thane palghar, family reunion resort in kelva beach, anniversary celebration resort palghar, flat walking beach resort maharashtra, quiet garden resort kelva with doctor on call'
+    }
 ];
